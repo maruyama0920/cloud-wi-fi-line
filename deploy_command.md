@@ -2,6 +2,6 @@
 
 ```bash
 # 方法A: ソースから直接デプロイ（env.yaml使用）
-gcloud config set project kekkon-line
+gcloud config set project line-inquiry-473106
 
-gcloud run deploy kekkon-line-check --source .  --region=asia-northeast1  --platform=managed  --allow-unauthenticated --env-vars-file env.yaml
+gcloud run deploy cloud-wi-fi-line --source .  --region=asia-northeast1  --platform=managed  --allow-unauthenticated --env-vars-file env.yaml
